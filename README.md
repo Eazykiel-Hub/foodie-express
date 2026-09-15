@@ -92,7 +92,7 @@ git clone https://github.com/Eazykiel-Hub/foodie-express.git
 ## 2️⃣ Navigate Into the Project
 
 ```bash
-cd nestafar
+cd foodie-express
 ```
 
 ---
